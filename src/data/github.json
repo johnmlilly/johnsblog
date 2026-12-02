@@ -1,6 +1,6 @@
 {
   "username": "johnmlilly",
-  "total": 799,
+  "total": 812,
   "weeks": [
     [
       {
@@ -1936,44 +1936,54 @@
         "date": "2026-11-30",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 13,
+        "level": 2
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
       }
     ]
   ],
   "recent": [
+    {
+      "repo": "karaspodcast",
+      "sha": "c344f092ad7ab9d0ae6de3a3d36e743352990a8f",
+      "message": "Update Amazon storefront and Pinterest links on /links",
+      "date": "2026-12-02T04:12:34Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/c344f092ad7ab9d0ae6de3a3d36e743352990a8f"
+    },
+    {
+      "repo": "karaspodcast",
+      "sha": "0b8c1091be3e0d28199ca0c78d90b0b40e9b6cfc",
+      "message": "Replace Decap CMS with Pages CMS",
+      "date": "2026-12-02T03:56:43Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/0b8c1091be3e0d28199ca0c78d90b0b40e9b6cfc"
+    },
+    {
+      "repo": "karaspodcast",
+      "sha": "b0bdb189d0a33d1de68fcd0f46d820b74b855eee",
+      "message": "Fix contact form submission, textarea, and reCAPTCHA placement",
+      "date": "2026-12-02T03:53:28Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/b0bdb189d0a33d1de68fcd0f46d820b74b855eee"
+    },
+    {
+      "repo": "karaspodcast",
+      "sha": "eaf142b4d9068169380171e5d64d014a890cc675",
+      "message": "Add /links link-in-bio page with CMS editing",
+      "date": "2026-12-02T03:23:42Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/eaf142b4d9068169380171e5d64d014a890cc675"
+    },
     {
       "repo": "francisroylilly",
       "sha": "cca64f6c2ba393155a7a44fd461dc3e5af23284e",
       "message": "fix: rename D1 binding SUBSCRIBERS_DB to DB",
       "date": "2026-11-14T02:35:00Z",
       "url": "https://github.com/johnmlilly/francisroylilly/commit/cca64f6c2ba393155a7a44fd461dc3e5af23284e"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "fd4965a929778d36acd0f4ae292daeae4d08f9d7",
-      "message": "docs: archive feature 15",
-      "date": "2026-11-14T02:21:13Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/fd4965a929778d36acd0f4ae292daeae4d08f9d7"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "0765c6ba7bab857077c186b1923b2b625ac4c52e",
-      "message": "chore: remove tsx package",
-      "date": "2026-11-14T02:08:31Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/0765c6ba7bab857077c186b1923b2b625ac4c52e"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "177aa8d4362e210de4ab28cb926f79be5a4e6fd6",
-      "message": "refactor(db): move libSQL out of worker",
-      "date": "2026-11-14T02:04:12Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/177aa8d4362e210de4ab28cb926f79be5a4e6fd6"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "b0375ddcd3c6fd5648058fc84c2d4935aa13bbad",
-      "message": "chore: update docs with d1 backfill",
-      "date": "2026-11-14T01:52:34Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/b0375ddcd3c6fd5648058fc84c2d4935aa13bbad"
     }
   ]
 }
