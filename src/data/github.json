@@ -1,6 +1,6 @@
 {
   "username": "johnmlilly",
-  "total": 809,
+  "total": 833,
   "weeks": [
     [
       {
@@ -1865,7 +1865,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 13,
+        "count": 16,
         "level": 2
       },
       {
@@ -1954,6 +1954,11 @@
       },
       {
         "date": "2026-12-18",
+        "count": 21,
+        "level": 3
+      },
+      {
+        "date": "2026-12-19",
         "count": 0,
         "level": 0
       }
@@ -1962,38 +1967,38 @@
   "recent": [
     {
       "repo": "karaspodcast",
-      "sha": "c344f092ad7ab9d0ae6de3a3d36e743352990a8f",
-      "message": "Update Amazon storefront and Pinterest links on /links",
-      "date": "2026-12-02T04:12:34Z",
-      "url": "https://github.com/johnmlilly/karaspodcast/commit/c344f092ad7ab9d0ae6de3a3d36e743352990a8f"
+      "sha": "646ece9e4c6c5ef682979370e349f9c0e88b5425",
+      "message": "fix: allow LightWidget script in CSP",
+      "date": "2026-12-18T20:30:15Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/646ece9e4c6c5ef682979370e349f9c0e88b5425"
     },
     {
       "repo": "karaspodcast",
-      "sha": "0b8c1091be3e0d28199ca0c78d90b0b40e9b6cfc",
-      "message": "Replace Decap CMS with Pages CMS",
-      "date": "2026-12-02T03:56:43Z",
-      "url": "https://github.com/johnmlilly/karaspodcast/commit/0b8c1091be3e0d28199ca0c78d90b0b40e9b6cfc"
+      "sha": "6856ac5c0d8cef0159e7fbd34f51fa0df0947c5c",
+      "message": "fix: manage custom domains in dashboard, keep workers.dev on",
+      "date": "2026-12-18T19:49:25Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/6856ac5c0d8cef0159e7fbd34f51fa0df0947c5c"
     },
     {
       "repo": "karaspodcast",
-      "sha": "b0bdb189d0a33d1de68fcd0f46d820b74b855eee",
-      "message": "Fix contact form submission, textarea, and reCAPTCHA placement",
-      "date": "2026-12-02T03:53:28Z",
-      "url": "https://github.com/johnmlilly/karaspodcast/commit/b0bdb189d0a33d1de68fcd0f46d820b74b855eee"
+      "sha": "3a1f2c3e23f7817e92995e681bca9220d0e84a71",
+      "message": "chore: attach karalorynlilly.com and www to the Worker",
+      "date": "2026-12-18T19:41:30Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/3a1f2c3e23f7817e92995e681bca9220d0e84a71"
     },
     {
       "repo": "karaspodcast",
-      "sha": "eaf142b4d9068169380171e5d64d014a890cc675",
-      "message": "Add /links link-in-bio page with CMS editing",
-      "date": "2026-12-02T03:23:42Z",
-      "url": "https://github.com/johnmlilly/karaspodcast/commit/eaf142b4d9068169380171e5d64d014a890cc675"
+      "sha": "6fd44c3241f01ff71c4292d42baf30681a860c19",
+      "message": "feat: replace Plyr with Video.js 10 audio player",
+      "date": "2026-12-18T19:36:31Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/6fd44c3241f01ff71c4292d42baf30681a860c19"
     },
     {
-      "repo": "francisroylilly",
-      "sha": "cca64f6c2ba393155a7a44fd461dc3e5af23284e",
-      "message": "fix: rename D1 binding SUBSCRIBERS_DB to DB",
-      "date": "2026-11-14T02:35:00Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/cca64f6c2ba393155a7a44fd461dc3e5af23284e"
+      "repo": "karaspodcast",
+      "sha": "63e1debb0d992bb9cfd2177cd9308b275da90aca",
+      "message": "chore: update IG widget",
+      "date": "2026-12-18T19:29:06Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/63e1debb0d992bb9cfd2177cd9308b275da90aca"
     }
   ]
 }
