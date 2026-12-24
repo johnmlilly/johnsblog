@@ -45,11 +45,11 @@ RESEND_API_KEY=your_resend_api_key
 ```
 
 ## Deployment
-Deployed to **Cloudflare Workers**. `wrangler.jsonc` points the `assets.directory` at `./dist` (Astro's build output).
+Pushes to `main` deploy to **Cloudflare Workers** automatically through Workers Builds. `wrangler.jsonc` points the `assets.directory` at `./dist` (Astro's build output).
 
 ```sh
 npm run build    # astro build -> dist/
-npm run deploy   # wrangler deploy
+npm run deploy   # astro build && wrangler deploy (manual escape hatch)
 ```
 
 The `RESEND_API_KEY` secret must be set on the Cloudflare Worker (not just locally):
