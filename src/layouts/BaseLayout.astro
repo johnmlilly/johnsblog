@@ -49,8 +49,10 @@ const socialImage = new URL(image, Astro.site).toString();
     </main>
     <Footer />
     <script>
-      import { createIcons, icons } from 'lucide';
-      createIcons({ icons });
+      // Only the icons SocialLinks uses: importing the full `icons` set would
+      // ship every Lucide icon to every page.
+      import { createIcons, Github, Linkedin, Mail } from 'lucide';
+      createIcons({ icons: { Github, Linkedin, Mail } });
     </script>
     <script>
       // Progressive enhancement: the hidden state (`.reveal-init`) is only
