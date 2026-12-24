@@ -43,7 +43,6 @@
   --color-text-muted: #a0a0a0;
   --color-primary: #60a5fa;
   /* Light blue color */
-  --color-primary-hover: #3b82f6;
   --color-secondary: #1e293b;
   --color-accent-1: #8b5cf6;
   /* Purple accent */
@@ -52,11 +51,8 @@
   --color-accent-3: #f59e0b;
   /* Amber accent */
   --color-border: #334155;
-  --color-card-bg: #111827;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --font-sans: var(--font-mono);
   --transition-speed: 0.2s;
-  --border-radius: 0;
   --page-width: 960px;
   --step--1: 0.8rem;
   --step-0: 0.95rem;
@@ -1141,10 +1137,4 @@ iframe {
 .console blockquote span {
   color: var(--color-text-muted);
   font-size: var(--step--1);
-}
-
-.lucide-square-arrow-out-up-right,
-.lucide-chevron-right {
-  width: 14px;
-  height: 14px;
 }
