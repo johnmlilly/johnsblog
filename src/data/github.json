@@ -1,6 +1,6 @@
 {
   "username": "johnmlilly",
-  "total": 871,
+  "total": 876,
   "weeks": [
     [
       {
@@ -1954,8 +1954,13 @@
       },
       {
         "date": "2026-12-25",
-        "count": 0,
-        "level": 0
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 1,
+        "level": 1
       }
     ]
   ],
