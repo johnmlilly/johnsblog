@@ -1,6 +1,6 @@
 {
   "username": "johnmlilly",
-  "total": 876,
+  "total": 879,
   "weeks": [
     [
       {
@@ -1931,10 +1931,36 @@
         "date": "2026-12-27",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 15,
+        "level": 3
       }
     ]
   ],
   "recent": [
+    {
+      "repo": "karaspodcast",
+      "sha": "3e64e77cfc854b21ca936c3d5cb9d9badf2a9b3f",
+      "message": "fix: give the Instagram feed iframe a title",
+      "date": "2026-12-28T08:03:26Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/3e64e77cfc854b21ca936c3d5cb9d9badf2a9b3f"
+    },
+    {
+      "repo": "karaspodcast",
+      "sha": "d25c3ba2938905ec433dc4f7919ac34aba81ada2",
+      "message": "fix: keep numeric episode titles as text so the build doesn't fail",
+      "date": "2026-12-28T08:03:26Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/d25c3ba2938905ec433dc4f7919ac34aba81ada2"
+    },
+    {
+      "repo": "karaspodcast",
+      "sha": "c15b79d803a4806a573d2ccddeb89e91c24f7052",
+      "message": "perf: serve the site fonts as woff2",
+      "date": "2026-12-28T08:03:26Z",
+      "url": "https://github.com/johnmlilly/karaspodcast/commit/c15b79d803a4806a573d2ccddeb89e91c24f7052"
+    },
     {
       "repo": "johnsblog",
       "sha": "886a5f46ad8e0c71729a07f650c41574d7f690df",
@@ -1948,27 +1974,6 @@
       "message": "Update src/data/home.json (via Pages CMS)",
       "date": "2026-12-24T03:37:17Z",
       "url": "https://github.com/johnmlilly/johnsblog/commit/54eabe91cbc2ead5aad68a742055243709c9ffc7"
-    },
-    {
-      "repo": "johnsblog",
-      "sha": "646c7cc262a4cad63fdfab4f9f430b19710a0179",
-      "message": "Update src/data/home.json (via Pages CMS)",
-      "date": "2026-12-24T03:21:56Z",
-      "url": "https://github.com/johnmlilly/johnsblog/commit/646c7cc262a4cad63fdfab4f9f430b19710a0179"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "0d0f9918420122894e9f45bfcdd2638e65c14e6f",
-      "message": "fix: apply the subscribe form's bot checks to comments",
-      "date": "2026-12-24T03:20:02Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/0d0f9918420122894e9f45bfcdd2638e65c14e6f"
-    },
-    {
-      "repo": "francisroylilly",
-      "sha": "7195b79556142db48b722de0721ff7ee423d3e0a",
-      "message": "chore: remove unused fonts and variable, fix README route list",
-      "date": "2026-12-24T01:52:01Z",
-      "url": "https://github.com/johnmlilly/francisroylilly/commit/7195b79556142db48b722de0721ff7ee423d3e0a"
     }
   ]
 }
