@@ -15,8 +15,8 @@ This is my personal blog and portfolio site, built with **[Astro](https://astro.
 
 ## Features
 - **Astro:** Component-based static site generation with server endpoints for the contact form and RSS feed.
-- **Pages CMS:** Git-based content management for blog posts, projects, skills, and page SEO metadata.
-- **Content Collections:** Blog, project, and skills content live in `src/content/` with typed schemas (`src/content.config.ts`).
+- **Pages CMS:** Git-based content management for blog posts, projects, the home page, and page SEO metadata.
+- **Content Collections:** Blog and project content live in `src/content/` with typed schemas (`src/content.config.ts`).
 - **Contact Form:** Server-side API route (`src/pages/api/contact.ts`) that sends submissions via **[Resend](https://resend.com/)**.
 - **Cloudflare Workers:** Deployed via `wrangler`, serving static assets from `dist/` alongside the server routes.
 - **Responsive Design:** Fully responsive and mobile-friendly layout.
